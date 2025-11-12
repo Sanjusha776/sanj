@@ -1,1 +1,2 @@
-cat, dog, wolf, rabbit, lion
+cat, dog, wolf, rabbit, lion, tiger
+
